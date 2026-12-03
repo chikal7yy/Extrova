@@ -37,7 +37,7 @@
         <p>Data: Kuesioner ENERGI XI (Perilaku), 636 responden.</p>
         <p>Mapel: PABP, KIK, MTK, B. Indonesia, PP, Produktif PPLG.</p></div>
     </div>
-    <div class="wrap copy">&copy; 2026 Tim Pengembang PPLG XI. Dibuat dengan HTML, CSS, JavaScript, dan Chart.js.</div>`;
+    <div class="wrap copy">&copy; 2026 </div>`;
   document.body.append(footer);
 
   // Scroll reveal (satu efek halus, hanya sekali per elemen)
